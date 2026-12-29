@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0ac4152c-d02d-4402-95d9-c14e065c1f4f">
+  <producedTypes>
+    <objectType typeId="4c8caf64-4521-404e-ad23-a52c306ee767" valueTypeId="07e4df4f-0a03-4d0a-a954-c4eb29edb906"/>
+    <refType typeId="750982c3-dc28-4e12-ae9f-3a8c6079c53b" valueTypeId="909a7c32-45d6-4453-b506-316961206ee4"/>
+    <selectionType typeId="f95c88c6-4b22-4efd-9b45-b452917f2db5" valueTypeId="23747356-bdd0-4f5b-8421-1a4115eec78a"/>
+    <listType typeId="c7c681a2-7454-43e5-8460-7695e44fe41f" valueTypeId="3f5931da-282a-4da3-9f0f-b33b79a4aaf1"/>
+    <managerType typeId="9c4f8c37-30ba-4cf5-8a8b-ab8f48bc0522" valueTypeId="5b094d0d-62a6-4944-9022-279e154d0120"/>
+  </producedTypes>
+  <name>КЛ_Дожности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дожности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.КЛ_Дожности.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.КЛ_Дожности.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="71c2255a-5ade-4f3f-bf49-ba48fe9b3bfc">
+    <name>Должность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
